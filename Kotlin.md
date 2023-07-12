@@ -28,3 +28,7 @@ https://developer.android.com/kotlin/first?hl=zh-cn
 其中一个成功案例来自 [Google Home 团队]，他们将新功能开发工作迁移到 Kotlin 后，代码库大小减少了 33%，NPE 崩溃次数减少了 30%。
 
 ## 如何使用Kotlin
+https://book.kotlincn.net/
+
+### Kotlin协程
+https://book.kotlincn.net/text/coroutines-guide.html
