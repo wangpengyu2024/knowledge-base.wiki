@@ -16,7 +16,7 @@ Mac 系统没有同意 Xcode 的许可协议
 解决：  
 `sudo xcodebuild -license`
   
-### 2、报错  
+### 2、报错：  
 npm error code 128
 npm error An unknown git error occurred
 npm error command git --no-replace-objects ls-remote ssh://git@github.com/whiskeysockets/libsignal-node.git
@@ -58,5 +58,6 @@ npm error permissions of the file and its containing directories, or try running
 npm error the command again as root/Administrator.
   
 原因：  
-权限不足问题，系统禁止当前用户在 /usr/local/lib/node_modules/ 目录下创建文件夹，这是 Mac 系统的安全限制导致的
+权限不足问题，系统禁止当前用户在 /usr/local/lib/node_modules/ 目录下创建文件夹，这是 Mac 系统的安全限制导致的  
+解决：  
 
